@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Celina – Art Therapy Workshop Application</title>
+
+  <meta name="description" content="Register for Celina's Art Therapy Workshop and receive a customized gift.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- HEADER -->
+
+    <div class="head">
+
+      <img class="logo" src="logo.png" alt="Celina Logo">
+
+      <h1>Art Therapy Workshop</h1>
+
+      <p>
+        Tell us about you and we’ll make you
+        a gift that’s just yours.
+      </p>
+
+    </div>
+
+
+    <!-- REGISTRATION FORM -->
+
+    <form id="f" novalidate>
+
+      <!-- NAME -->
+
+      <div class="f">
+
+        <label for="name">Name</label>
+
+        <input id="name" type="text" autocomplete="name" placeholder="Enter your full name" required>
+
+        <p class="err" data-for="name"></p>
+
+      </div>
+
+
+      <!-- PHONE AND DATE OF BIRTH -->
+
+      <div class="row">
+
+        <div class="f">
+
+          <label for="phone">Phone Number</label>
+
+          <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required>
+
+          <p class="err" data-for="phone"></p>
+
+        </div>
+
+
+        <div class="f">
+
+          <label for="dob">Date of Birth 🎂</label>
+
+          <input id="dob" type="date" autocomplete="bday" required>
+
+          <p class="err" data-for="dob"></p>
+
+        </div>
+
+      </div>
+
+
+      <!-- FAVORITE COLOR -->
+
+      <div class="f">
+
+        <label for="color">Your Favorite Color</label>
+
+        <input id="color" type="text" placeholder="e.g. Purple" required>
+
+        <p class="err" data-for="color"></p>
+
+      </div>
+
+
+      <!-- FAVORITE FOOD -->
+
+      <div class="f">
+
+        <label for="food">Your Favorite Food</label>
+
+        <input id="food" type="text" placeholder="e.g. Pizza" required>
+
+        <p class="err" data-for="food"></p>
+
+      </div>
+
+
+      <!-- PHOTO UPLOAD -->
+
+      <div class="f">
+
+        <span class="lab">Your Picture 📸</span>
+
+        <label class="pick">
+
+          <input id="photo" type="file" accept="image/*" required>
+
+          <span class="thumb" id="thumb">🎁</span>
+
+          <span>
+
+            Choose a photo
+
+            <br>
+
+            <span class="hint">
+              We use it to make your customized gift.
+            </span>
+
+          </span>
+
+        </label>
+
+        <p class="err" data-for="photo"></p>
+
+      </div>
+
+
+      <!-- INSTAPAY PAYMENT -->
+
+      <div class="pay">
+
+        <div class="nm">
+          Pay by InstaPay 💜
+        </div>
+
+        <b id="ip">01271353583</b>
+
+        <div class="nm">
+          Madonna Ashraf
+        </div>
+
+        <p class="payment-note">
+          Copy the payment number and use it
+          to complete your payment through InstaPay.
+        </p>
+
+        <div class="payment-actions">
+
+          <a id="instapayLink" class="btn" href="https://ipn.eg/S/mina_ashraf99/instapay/7k2NQt" target="_blank"
+            rel="noopener noreferrer">
+            💜 Pay Now with InstaPay
+          </a>
+
+          <button type="button" class="alt" id="copyPayment">
+            📋 Copy Payment Number
+          </button>
+
+        </div>
+
+        <p class="payment-note" id="paymentStatus" role="status" aria-live="polite"></p>
+
+      </div>
+
+
+      <!-- SUBMIT -->
+
+      <button type="submit">
+        Review My Application 💜
+      </button>
+
+    </form>
+
+
+    <!-- APPLICATION REVIEW -->
+
+    <section class="done" id="done" hidden>
+
+      <h2>Almost Done! 🎉</h2>
+
+      <p>
+        Check your details, then send them
+        to us on WhatsApp.
+      </p>
+
+      <div class="sum" id="sum"></div>
+
+
+      <ol class="steps">
+
+        <li>
+          Tap "Send on WhatsApp".
+        </li>
+
+        <li>
+          Attach your photo in the WhatsApp chat.
+        </li>
+
+        <li>
+          Attach your InstaPay payment screenshot.
+        </li>
+
+      </ol>
+
+
+      <a class="btn" id="wa" href="#" target="_blank" rel="noopener">
+        Send on WhatsApp 💬
+      </a>
+
+
+      <button class="alt" type="button" id="copy">
+        Copy My Details
+      </button>
+
+
+      <button class="alt" type="button" id="back">
+        Edit My Answers
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
